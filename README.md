@@ -1,6 +1,6 @@
 # Tarik — Open-Source Maintainer (`@tarikra1`)
 
-Building production open-source infrastructure across **Arabic & Moroccan Darija speech/document engineering**, **programmatic video & Adobe NLE automation**, and **observable AI agent tooling**.
+Building production open-source infrastructure across **Arabic & Moroccan Darija speech/document engineering**, **programmatic video & Adobe NLE automation**, and **AI agent developer tooling**.
 
 ---
 
@@ -25,17 +25,17 @@ Building production open-source infrastructure across **Arabic & Moroccan Darija
 | [**`reel-viral-auditor`**](https://github.com/tarikra1/reel-viral-auditor) | Empirical short-form video diagnostic engine measuring hook speech onset, cut cadence, dead air, static holds, and EBU R128 loudness with PNG scorecard output | Python · OpenCV · FFmpeg |
 | [**`ransac-tracked-3d-words`**](https://github.com/tarikra1/ransac-tracked-3d-words) | Pyramidal Lucas-Kanade optical-flow & RANSAC planar homography camera analyzer + brushed-metal 3D extruded typography compositor & AE keyframe exporter | Python · OpenCV · NumPy |
 | [**`real-estate-ae-cadastre`**](https://github.com/tarikra1/real-estate-ae-cadastre) | Zero-dependency ES3 ExtendScript compiler generating aerial drone parcel-boundary cadastre polygons, shoelace area readouts, and architectural spec grids in After Effects | Python · ExtendScript · GeoJSON |
-| [**`ffmpeg-filtergraph-builder`**](https://github.com/tarikra1/ffmpeg-filtergraph-builder) | Composable FFmpeg `-filter_complex` builder for 9:16 smart crop, EBU R128 loudness normalization, and sidechain audio ducking | Python · FFmpeg |
-| [**`srt-reels-formatter`**](https://github.com/tarikra1/srt-reels-formatter) · [**`silence-jumpcut-planner`**](https://github.com/tarikra1/silence-jumpcut-planner) · [**`ae-live-bridge`**](https://github.com/tarikra1/ae-live-bridge) · [**`premiere-lumetri-presets`**](https://github.com/tarikra1/premiere-lumetri-presets) | Focused NLE & short-form editing libraries for subtitle flicker smoothing, consonant-safe jump-cut EDLs, and Premiere Lumetri generation | Python · NLE |
+| [**`ffmpeg-filtergraph-builder`**](https://github.com/tarikra1/ffmpeg-filtergraph-builder) · [**`srt-reels-formatter`**](https://github.com/tarikra1/srt-reels-formatter) · [**`silence-jumpcut-planner`**](https://github.com/tarikra1/silence-jumpcut-planner) · [**`ae-live-bridge`**](https://github.com/tarikra1/ae-live-bridge) · [**`premiere-lumetri-presets`**](https://github.com/tarikra1/premiere-lumetri-presets) | Composable FFmpeg filtergraphs, subtitle flicker smoothing, consonant-safe jump-cut EDLs, and Premiere Lumetri generation | Python · NLE |
 
 ---
 
-### 3. Observable AI Agents, MCP Infrastructure & Maintainer Hygiene
+### 3. AI Agent Infrastructure, MCP Servers & Maintainer Hygiene
 | Repository | Focus | Stack |
 |---|---|---|
-| [**`agent-screen-cursor-hud`**](https://github.com/tarikra1/agent-screen-cursor-hud) | Human-speed cubic-Bezier cursor trajectory planner, click-through Win32 HUD action banner, and glowing click-ring overlay for transparent Computer-Use desktop agents | Python · Win32 UIA · Bezier |
-| [**`telegram-user-mcp`**](https://github.com/tarikra1/telegram-user-mcp) | Async Model Context Protocol (MCP) server & CLI for personal Telegram MTProto workflows with zero-lock session pooling | Python · MCP · AsyncIO |
-| [**`mcp-stdio-guardian`**](https://github.com/tarikra1/mcp-stdio-guardian) · [**`skillmd-validator`**](https://github.com/tarikra1/skillmd-validator) · [**`ai-media-cost-guard`**](https://github.com/tarikra1/ai-media-cost-guard) · [**`agent-memory-sync`**](https://github.com/tarikra1/agent-memory-sync) · [**`script-humanizer-lint`**](https://github.com/tarikra1/script-humanizer-lint) · [**`tarik-prompt`**](https://github.com/tarikra1/tarik-prompt) | MCP JSON-RPC stdout hygiene, `SKILL.md` schema/secret auditing, pre-flight generative budget gates, cross-PC SQLite sync, and spoken-copy linting | Python · MCP · DevTools |
+| [**`telegram-user-mcp`**](https://github.com/tarikra1/telegram-user-mcp) | Async Model Context Protocol (MCP) server & CLI for personal Telegram MTProto workflows with zero-lock session pooling and 19 agent tools | Python · MCP · AsyncIO |
+| [**`mcp-stdio-guardian`**](https://github.com/tarikra1/mcp-stdio-guardian) | Stdout-hygiene context guard, JSON-RPC 2.0 frame validator, and tool schema auditor for Python stdio MCP servers | Python · MCP · JSON-RPC |
+| [**`skillmd-validator`**](https://github.com/tarikra1/skillmd-validator) | Schema validator, broken-reference checker, secret/path scanner, and token estimator for `SKILL.md` AI agent skills | Python · Agent Skills |
+| [**`ai-media-cost-guard`**](https://github.com/tarikra1/ai-media-cost-guard) · [**`agent-memory-sync`**](https://github.com/tarikra1/agent-memory-sync) · [**`script-humanizer-lint`**](https://github.com/tarikra1/script-humanizer-lint) · [**`tarik-prompt`**](https://github.com/tarikra1/tarik-prompt) | Pre-flight generative budget gates, cross-PC SQLite workspace sync, spoken-script AI-cliché linting, and bilingual prompt blueprints | Python · DevTools |
 
 ---
 
